@@ -4,10 +4,6 @@ I'm a Computer Engineering student at Ain Shams University in Cairo, graduating 
 
 **I'm looking for an AI / Machine Learning internship.** You can reach me on [LinkedIn](https://www.linkedin.com/in/youssef-mohammad-el-sayed-abdel-fattah-3a1b80354).
 
-[![Local RAG Assistant answering a question from a PDF, with the cited passages highlighted](https://raw.githubusercontent.com/youssefmohammedex-code/local-rag-assistant/main/docs/demo.gif)](https://github.com/youssefmohammedex-code/local-rag-assistant)
-
-*My Local RAG Assistant answering a question from a PDF and citing its sources (generation sped up).*
-
 ## AI and machine learning projects
 
 | Project | What it does | Result |
