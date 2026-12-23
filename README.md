@@ -9,7 +9,7 @@ I'm a Computer Engineering student at Ain Shams University in Cairo, graduating 
 | Project | What it does | Result |
 |---|---|---|
 | [Local RAG Assistant](https://github.com/youssefmohammedex-code/local-rag-assistant) | Answers questions about your documents offline and cites its sources | Right passage ranked first for 95% of 57 test questions |
-| [Text-to-SQL Agent](https://github.com/youssefmohammedex-code/text-to-sql-agent) | Turns plain-English questions into SQL and corrects its own errors | 64% on 100 held-out questions from the Spider benchmark, with a 3B model |
+| [Text-to-SQL Agent](https://github.com/youssefmohammedex-code/text-to-sql-agent) | Turns plain-English questions into SQL and corrects its own errors ([demo with recorded replies](https://youssef-sql-agent.streamlit.app/)) | 64% on 100 held-out questions from the Spider benchmark, with a 3B model |
 | [CPU Text Classifier](https://github.com/youssefmohammedex-code/cpu-text-classifier) | Sorts news into 4 topics through an API | 92.2% accuracy, with response time cut from 15.4 ms to 5.3 ms |
 | [CIFAR-10 Image Classifiers](https://github.com/youssefmohammedex-code/cifar10-image-classifiers) | Compares k-NN, MLP and CNN models on images | 91.5% test accuracy with the CNN |
 
