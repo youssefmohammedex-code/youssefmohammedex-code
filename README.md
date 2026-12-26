@@ -8,7 +8,7 @@ I'm a Computer Engineering student at Ain Shams University in Cairo, graduating 
 
 | Project | What it does | Result |
 |---|---|---|
-| [Local RAG Assistant](https://github.com/youssefmohammedex-code/local-rag-assistant) | Answers questions about your documents offline and cites its sources | Right passage ranked first for 95% of 57 test questions, and 807 automated tests |
+| [Local RAG Assistant](https://github.com/youssefmohammedex-code/local-rag-assistant) | Answers questions about your documents offline and cites its sources | Right passage ranked first for 95% of 57 test questions, and over 800 automated tests |
 | [Text-to-SQL Agent](https://github.com/youssefmohammedex-code/text-to-sql-agent) | Turns plain-English questions into SQL and corrects its own errors ([demo with recorded answers](https://youssefmohammedex-code.github.io/text-to-sql-agent/)) | 64% on 100 held-out questions from the Spider benchmark, with a 3B model |
 | [CPU Text Classifier](https://github.com/youssefmohammedex-code/cpu-text-classifier) | Sorts news into 4 topics, through an API or in the browser ([live demo](https://youssefmohammedex-code.github.io/cpu-text-classifier/), [model on Hugging Face](https://huggingface.co/youssefmohammad/minilm-ag-news)) | 92.2% accuracy, with response time cut from 15.4 ms to 5.3 ms |
 | [Model Watch](https://github.com/youssefmohammedex-code/model-watch) | Notices when the news has changed since a model was trained, and replaces the model safely, with FastAPI and PostgreSQL ([live demo](https://youssefmohammedex-code.github.io/model-watch/)) | Alert after about 100 newer articles, with false alarms in 1.7% of 1,000 simulated runs |
