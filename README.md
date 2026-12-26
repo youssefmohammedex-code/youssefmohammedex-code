@@ -2,7 +2,7 @@
 
 I'm a Computer Engineering student at Ain Shams University in Cairo, graduating in autumn 2027. I build AI and machine learning projects that run on an ordinary laptop CPU, and I measure how well they work.
 
-**I'm looking for an AI / Machine Learning internship.** You can reach me on [LinkedIn](https://www.linkedin.com/in/youssef-mohammad-el-sayed-abdel-fattah-3a1b80354).
+**I'm looking for an AI / Machine Learning internship.** You can reach me on [LinkedIn](https://www.linkedin.com/in/youssef-mohammad-el-sayed).
 
 ## AI and machine learning projects
 
